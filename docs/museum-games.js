@@ -35,6 +35,12 @@
   }
   function validURL(value){try{const u=new URL(value);return u.protocol==='https:'&&u.origin===location.origin}catch{return false}}
   function showMenu(){keys.clear();showDetail('games')}
+  const wing = document.createElement('button');
+  wing.textContent = 'Exhibit wing';
+  wing.className = 'museum-menu-button';
+  wing.style.bottom = '80px';
+  wing.onclick = () => location.assign('rooms.html');
+  document.body.append(wing);
   menuButton.onclick=showMenu;
   document.addEventListener('keydown',e=>{if(e.code==='Escape'&&!shell.hidden){e.preventDefault();e.stopImmediatePropagation();stopExhibit(false)}},true);
   window.showMuseumGames=showMenu;

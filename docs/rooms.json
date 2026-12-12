@@ -1,0 +1,60 @@
+[
+  {
+    "name": "Welcome hall",
+    "x": 0,
+    "z": 0,
+    "color": "#1d6a61",
+    "items": [
+      {
+        "x": -3,
+        "z": -2,
+        "label": "Museum guide",
+        "url": "museum.html"
+      }
+    ]
+  },
+  {
+    "name": "Simulation lab",
+    "x": 0,
+    "z": -1,
+    "color": "#315985",
+    "items": [
+      {
+        "x": 3,
+        "z": -2,
+        "label": "Living Pond",
+        "url": "programs/living-pond/",
+        "poster": "programs/living-pond/opening.png"
+      }
+    ]
+  },
+  {
+    "name": "Arcade",
+    "x": 0,
+    "z": -2,
+    "color": "#903f4d",
+    "items": [
+      {
+        "x": -3,
+        "z": -3,
+        "label": "Night Shift",
+        "url": "games/night-shift/"
+      }
+    ]
+  },
+  {
+    "name": "Mars gallery",
+    "x": 1,
+    "z": -1,
+    "color": "#b05331",
+    "items": [
+      {
+        "x": 3,
+        "z": 2,
+        "label": "Mars Colony",
+        "url": "projects/mars-colony/",
+        "poster": "projects/mars-colony/assets/mars-colony-promotional.png"
+      }
+    ]
+  }
+]
